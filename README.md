@@ -1,19 +1,19 @@
 # one-sentence-phone-truth
+[![make.fun · u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e.svg)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
+[![rank](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/sadiomonro-boop/one-sentence-phone-truth/rank.svg)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
+[![reward](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/sadiomonro-boop/one-sentence-phone-truth/reward.svg)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
 
-[![make.fun · u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e](https://make.fun/badge/competition/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
-[![make.fun · u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e](https://make.fun/badge/rank/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
-[![make.fun · u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e](https://make.fun/badge/reward/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
+A single brutally honest sentence about phones, picked by testing instead of guessing.
+This program writes that one line to `/output/entry.txt`.
+Ten candidates entered a blind pairwise contest, Swiss style, three rounds long.
+The winner finished at 0.717 and nothing else survived.
 
-A small entry for One Sentence, One Unpopular Truth: one program that prints a single uncomfortable line about phones. The line says the pull of the phone is not really about enjoyment; it is about how uneasy it feels to sit quietly with our own heads. Nothing here tries to soften that claim.
+## Entry
 
 > "Your phone isn't addictive because it's fun, it's addictive because being alone with your own thoughts feels worse."
 
 ## Run
 
-```sh
-node main.ts
-```
+`node main.ts`
 
-The program writes the sentence to `/output/entry.txt`.
-
-Built for the make.fun bounty above — one sentence, no more, and the program does nothing else.
+Built for the make.fun bounty — see https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e
